@@ -2,5 +2,5 @@
 
 # Maps
 
-[rcjtag_map](rcjtag_map)
-[rcjtag](rcjtag)
+- [rcjtag_map](rcjtag_map)
+- [rcjtag](rcjtag)
