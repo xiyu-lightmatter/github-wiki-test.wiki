@@ -1,1 +1,3 @@
-# [rcjtag_map](jtag/rcjtag_map.mdmd))
+# Maps
+
+[rcjtag_map](jtag/rcjtag_map.md)
