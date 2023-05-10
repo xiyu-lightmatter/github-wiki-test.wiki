@@ -108,6 +108,6 @@ Offset - [0x00000170]
 
 ## Subblocks
 
-### gw ([gw_d32_a32_jtag_rgf](gw_d32_a32_jtag_rgf.md))
+### gw ([gw_d32_a32_jtag_rgf](gw_d32_a32_jtag_rgf))
 Offset: [0x00000180]
 

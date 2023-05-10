@@ -2,6 +2,6 @@
 
 ## Subblocks
 
-### jtag ([rcjtag](rcjtag.md))
+### jtag ([rcjtag](rcjtag))
 Offset: [0x00000000]
 
